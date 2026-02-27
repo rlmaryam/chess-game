@@ -1,0 +1,33 @@
+html, body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eee;
+}
+
+.chessboard {
+    width: 80vmin;
+    height: 80vmin;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    border: 5px solid #333;
+}
+
+.chessboard div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 7vmin;
+}
+
+/* Chess Colors */
+.light {
+    background-color: #f0d9b5;
+}
+
+.dark {
+    background-color: #b58863;
+}
